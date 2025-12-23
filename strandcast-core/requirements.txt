@@ -1,0 +1,21 @@
+# User Provided Base
+mcp
+google-genai
+memori
+sqlalchemy
+psycopg2-binary
+pgvector                # PostgreSQL vector extension Python client
+vastai-sdk
+python-dotenv
+chainlit
+langgraph
+langchain-google-genai
+
+# Critical Missing Dependencies
+openai                  # Required for Memori/Mem0 embeddings
+langchain-openai        # Integration for OpenAI (Memori/Graph)
+langchain-ollama        # Integration for Local LLMs
+langchain               # Base framework (required by LangGraph/Community)
+langchain-community     # Standard tools/utilities
+requests                # Required for Linear & Directus API calls
+pydantic                # Required for Data Validation & LangGraph State

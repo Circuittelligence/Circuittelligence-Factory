@@ -1,0 +1,21 @@
+{
+    "name": "Strandcast Connector",
+    "dockerFile": "Dockerfile",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "telemetry.telemetryLevel": "off",
+                "workbench.activityBar.location": "hidden",
+                "extensions.ignoreRecommendations": true,
+                "terminal.integrated.defaultProfile.linux": "bash",
+                "geminicodeassist.agentYoloMode": true,
+                "geminicodeassist.agentDebugMode": true
+            },
+            "extensions": [
+                "ms-python.python"
+            ]
+        }
+    },
+    // Mount the user's settings if needed, or keep completely isolated
+    "remoteUser": "vscode"
+}

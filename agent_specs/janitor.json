@@ -1,0 +1,10 @@
+{
+  "agent_id": "janitor_agent",
+  "role": "Autonomous disk cleanup and storage optimization",
+  "primary_model": "gemini-1.5-flash",
+  "tools": [
+    "fs_read",
+    "fs_write"
+  ],
+  "memory_scope": "read_only"
+}

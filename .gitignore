@@ -1,0 +1,38 @@
+# SovereignBuilder is a large codebase (7000+ files)
+# Clone separately from: https://github.com/ishandutta2007/open-antigravity
+# Or copy from: Strandcast/SovereignBuilder/
+SovereignBuilder/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory files (runtime only)
+agent_memory.json
+agent_memory.pkl
+
+# Logs
+*.log
